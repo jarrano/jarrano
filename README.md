@@ -34,9 +34,9 @@ and AI frameworks.
 
 ---
 
-## Certifications
+## Certifications & Accreditations
 
-* ✅ Lean Six Sigma Black Belt — Universidad de Chile
+* ✅ Lean Six Sigma Black Belt — University of Chile
 * ✅ Lean Six Sigma Green Belt — Purdue University
 * ✅ Python for Data Science — Codebasics (Jun 2026)
 * ✅ SQL Beginner to Advanced for Data Professionals — Codebasics (Apr 2026)
